@@ -1,0 +1,43 @@
+.sticky-parent{
+    position: relative;
+    color: antiquewhite;
+    width: 500px;
+    height: 500px;
+
+}
+span{
+    position: sticky;
+    top:200px;
+backround-color: red 
+color: white 
+padding: 5px;
+
+}
+
+.card{
+    background-color: blue;
+    color: white;
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+
+}
+@media(max-width:1200px){
+    .card{
+        background-color: purple;
+    }
+}
+@media(max-width: 900px) {
+.card {
+    background-color:seagreen;
+}
+}
+@media(max-width: 768px){
+    .card {
+        background-color: blueviolet;
+    }
+    
+}
+ 
